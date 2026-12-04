@@ -1,0 +1,2 @@
+# Core assistant runs on the Python standard library only (pure-Python TF-IDF).
+# Optional production extensions: openai, sentence-transformers, chromadb, faiss-cpu
